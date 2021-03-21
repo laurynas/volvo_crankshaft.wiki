@@ -1,4 +1,4 @@
-Initially I tried to use original RTI display and kind of succeeded using [VGA666](https://www.amazon.de/gp/search/ref=as_li_qf_sp_sr_il_tl?ie=UTF8&tag=laurynas-21&keywords=VGA666&index=aps&camp=1638&creative=6742&linkCode=xm2&linkId=dc5ef9b7fe7736752b639d321ee70023) header on Raspberry Pi.
+Initially I tried to use original RTI display and kind of succeeded using [VGA666](https://uk.pi-supply.com/products/gert-vga-666-hardware-vga-raspberry-pi) header on Raspberry Pi.
 
 config.txt VGA666 settings:
 
