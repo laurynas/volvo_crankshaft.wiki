@@ -17,3 +17,5 @@ Also you need to plug both VGA VSYNC and HSYNC wires into single RTI display VGA
 You can find more details about signals in [my other RTI display experiment](https://github.com/laurynas/volvo).
 
 The reason why I finally decided to replace the screen was that I couldn't get the colors right and resolution is quite low. However, using original screen would be nice!
+
+Also I have tried using HDMI -> VGA converter, but no success, because screen resolution is too low.
